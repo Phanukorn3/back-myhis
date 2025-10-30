@@ -3,7 +3,7 @@ import { ref } from "vue";
 import bgImage from "../assets/tennis.jpg";
 import TextInput from "../components/textinput.vue";
 import { useRouter } from "vue-router"; // 1. import useRouter
-import axios from "axios"; // 2. import axios
+import axios from "axios";
 
 // --- State เดิม ---
 const username = ref("");
@@ -55,7 +55,6 @@ const handleLogin = async () => {
 
 <template>
   <div class="h-screen flex flex-col">
-    <nav class="bg-white-100 h-20"></nav>
 
     <div
       class="flex-1 flex items-center justify-center relative" 
